@@ -1,0 +1,33 @@
+#------------------- Основные настройки -------------------
+PROJECT_NAME           = "BrickGame Tetris"
+PROJECT_BRIEF          = "Тетрис: библиотека логики игры и CLI-интерфейс"
+OUTPUT_DIRECTORY       = docs
+CREATE_SUBDIRS         = YES
+
+# язык комментариев
+OUTPUT_LANGUAGE        = Russian
+
+# Парсим C-код
+OPTIMIZE_OUTPUT_FOR_C  = YES
+EXTRACT_ALL            = YES
+EXTRACT_STATIC         = YES
+EXTRACT_PRIVATE        = YES
+
+#------------------- Входные файлы -------------------
+# Мы в каталоге src, поэтому пути относительно src
+INPUT                  = brick_game gui
+FILE_PATTERNS          = *.c *.h
+RECURSIVE              = YES
+
+#------------------- Формат выходной документации -------------------
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+
+GENERATE_LATEX         = YES
+LATEX_OUTPUT           = latex
+
+# Можно выключить ман/rtf и прочее
+GENERATE_RTF           = NO
+GENERATE_MAN           = NO
+GENERATE_XML           = NO
+GENERATE_DOCBOOK       = NO
